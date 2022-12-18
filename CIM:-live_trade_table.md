@@ -17,6 +17,7 @@ Captures a live trade for storage in a database.
         "price": "Float of the executed price",
         "order_id": "String of a unique identifier for the order"
     }
+```
 
 ## Fields
 ### strategy
