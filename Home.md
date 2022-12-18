@@ -1,1 +1,1 @@
-Welcome to the python_trading_bot wiki!
+# Welcome to the Python Trading Bot Wiki!
