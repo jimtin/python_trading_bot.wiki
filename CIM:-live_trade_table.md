@@ -3,7 +3,7 @@
 Captures a live trade for storage in a database. 
 
 ## Structure
-`"live_trade_table": {
+```"live_trade_table": {
         "strategy": "String defining strategy",
         "exchange": "String defining the exchange being used",
         "trade_type": "String of the type of trade: BUY / SELL / BUY_STOP / SELL_STOP",
@@ -16,7 +16,7 @@ Captures a live trade for storage in a database.
         "status": "String of the status: CANCELLED / PLACED ",
         "price": "Float of the executed price",
         "order_id": "String of a unique identifier for the order"
-    }`
+    }
 
 ## Fields
 ### strategy
