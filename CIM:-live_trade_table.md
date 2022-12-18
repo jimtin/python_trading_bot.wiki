@@ -71,7 +71,3 @@ Float of the price being offered. Not used when a MARKET BUY order is executed.
 
 ### order_id
 String of the unique identifier of the order as used by relevant trading platform. 
-
- 
-
- 
