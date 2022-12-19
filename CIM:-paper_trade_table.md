@@ -67,6 +67,9 @@ String of the status of order / position. Options include:
 1. placed -> Only applies when order_stage = order
 2. canceled -> Applies to all order_stage options
 3. cancel_failed -> applies when an order cancel was not successful
+4. position -> when an order turns into a position
+5. position_modified -> when a position has been modified by algorithmic trading bot
+6. sold -> when the full position has been sold
 
 ### price
 Float of the price being offered. Not used when a MARKET BUY order is executed. 
