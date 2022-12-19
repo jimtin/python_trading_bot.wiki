@@ -45,6 +45,7 @@ String, including options:
 String including options:
 1. *trailing_stop_update* -> trailing stop updated
 2. *take_profit_update* -> take profit value updated (applies only when trailing stop not also updated)
+3. *cancel* -> cancel open position
 
 ### symbol
 String of the financial instrument being used. Must comply with relevant trading platform requirements. 
